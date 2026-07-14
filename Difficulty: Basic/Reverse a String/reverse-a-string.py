@@ -1,4 +1,7 @@
 class Solution:
     def reverseString(self, s: str) -> str:
         # code here
-        return s[::-1]
+        rev = ""
+        for ch in s:
+            rev = ch+ rev
+        return rev
