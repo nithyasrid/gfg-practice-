@@ -1,14 +1,5 @@
 class Solution:
-    def getSecondLargest(self, arr):
+    def getSecondLargest(self, arr: list[int]) -> int:
         # code here
-        
-        largest = -1
-        sec = -1
-        for num in arr:
-            if num >largest:
-                second = largest
-                largest = num 
-                
-            elif num != largest and num > second:
-                second = num 
-        return second         
+        keys = sorted(set(arr))
+        return keys[-2] if len(keys)>1 else -1
